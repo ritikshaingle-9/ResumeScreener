@@ -1,0 +1,21 @@
+John Doe
+Email: john.doe@example.com
+Phone: +1-555-123-4567
+
+Professional Summary:
+Software developer with 5 years of experience in full-stack development, specializing in C#, .NET, ASP.NET Core, and SQL Server. Experienced in cloud deployment using Azure and AWS.
+
+Skills:
+- C#
+- .NET Core / ASP.NET Core
+- SQL / SQL Server
+- Azure / AWS
+- Docker / Kubernetes
+- React / JavaScript
+- Python / Java
+
+Work Experience:
+Software Engineer at Tech Solutions Inc. (2018 - Present)
+- Developed and maintained web applications using ASP.NET Core and React.
+- Implemented RESTful APIs and integrated third-party services.
+- Automated deployment pipelines using Docker and Kubernetes.

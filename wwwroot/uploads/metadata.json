@@ -1,0 +1,68 @@
+[
+  {
+    "OriginalFileName": "sample_resume.txt",
+    "StoredFileName": "bc764c32-24a7-4dfc-80b6-1b4e3cc8747f.txt",
+    "UploadTime": "2025-09-26T07:32:44.4027154Z",
+    "Size": 674,
+    "ContentType": "text/plain",
+    "Email": "john.doe@example.com",
+    "Skills": [
+      "C#",
+      ".NET",
+      "ASP.NET",
+      "SQL",
+      "AZURE",
+      "DOCKER",
+      "KUBERNETES",
+      "REACT",
+      "JAVASCRIPT",
+      "PYTHON",
+      "JAVA",
+      "AWS"
+    ]
+  },
+  {
+    "OriginalFileName": "sample_resume.txt",
+    "StoredFileName": "ab02a1e1-8a8f-41c9-8812-66bd24e4228a.txt",
+    "UploadTime": "2025-09-26T08:00:50.1462518Z",
+    "Size": 674,
+    "ContentType": "text/plain",
+    "Email": "john.doe@example.com",
+    "Skills": [
+      "C#",
+      ".NET",
+      "ASP.NET",
+      "SQL",
+      "AZURE",
+      "DOCKER",
+      "KUBERNETES",
+      "REACT",
+      "JAVASCRIPT",
+      "PYTHON",
+      "JAVA",
+      "AWS"
+    ]
+  },
+  {
+    "OriginalFileName": "sample_resume.txt",
+    "StoredFileName": "040f6f15-6ebb-4e02-b2be-d77bcb78f5a2.txt",
+    "UploadTime": "2025-09-26T08:07:24.2994283Z",
+    "Size": 674,
+    "ContentType": "text/plain",
+    "Email": "john.doe@example.com",
+    "Skills": [
+      "C#",
+      ".NET",
+      "ASP.NET",
+      "SQL",
+      "AZURE",
+      "DOCKER",
+      "KUBERNETES",
+      "REACT",
+      "JAVASCRIPT",
+      "PYTHON",
+      "JAVA",
+      "AWS"
+    ]
+  }
+]

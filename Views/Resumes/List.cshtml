@@ -1,0 +1,44 @@
+@model List<ResumeScreener.Controllers.ResumesController.ResumeMeta>
+
+@{
+    ViewData["Title"] = "Uploaded Resumes";
+}
+
+<h2>Uploaded Resumes</h2>
+
+@if (!Model.Any())
+{
+    <p>No resumes uploaded yet.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Original File Name</th>
+                <th>Email</th>
+                <th>Skills</th>
+                <th>Upload Time (UTC)</th>
+                <th>Size (KB)</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var resume in Model)
+            {
+                <tr>
+                    <td>@resume.OriginalFileName</td>
+                    <td>@resume.Email</td>
+                    <td>@string.Join(", ", resume.Skills)</td>
+                    <td>@resume.UploadTime.ToString("yyyy-MM-dd HH:mm:ss")</td>
+                    <td>@(resume.Size / 1024)</td>
+                    <td>
+                        <a asp-action="Download" asp-route-id="@resume.StoredFileName" class="btn btn-sm btn-primary">Download</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<a asp-action="Upload" class="btn btn-success mt-2">Upload New Resume</a>

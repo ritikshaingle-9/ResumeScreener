@@ -1,0 +1,27 @@
+@model List<ResumeScreener.Models.JobDescription>
+
+<h2>Saved Job Descriptions</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Role</th>
+            <th>Description</th>
+            <th>Required Skills</th>
+            <th>Minimum Experience (Years)</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var job in Model)
+        {
+            <tr>
+                <td>@job.Role</td>
+                <td>@job.Description</td>
+                <td>@string.Join(", ", job.RequiredSkills ?? new List<string>())</td>
+                <td>@job.MinExperienceYears</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a href="@Url.Action("Create", "JobDescription")" class="btn btn-primary">Add New Job</a>
