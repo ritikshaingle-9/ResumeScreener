@@ -1,9 +1,21 @@
-using Microsoft.AspNetCore.Http.Features; // 👈 add this at the top
+using Microsoft.AspNetCore.Http.Features; // 👈 for upload size
+using Microsoft.EntityFrameworkCore;      // 👈 for DbContext
+using ResumeScreener.Data;                // 👈 for ApplicationDbContext
+using ResumeScreener.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+
+// --- Register your Resume Parser & Scorer services ---
+builder.Services.AddSingleton<IResumeParser, ResumeParser>();
+builder.Services.AddSingleton<IResumeScorer, ResumeScorer>();
+
+// --- Register ApplicationDbContext ---
+// Using InMemory database for testing, change to SQL Server in production
+builder.Services.AddDbContext<ApplicationDbContext>(options =>
+    options.UseInMemoryDatabase("ResumeScreenerDB"));
 
 // ✅ Allow up to 50 MB uploads (change as needed)
 builder.Services.Configure<FormOptions>(options =>
@@ -17,7 +29,6 @@ var app = builder.Build();
 if (!app.Environment.IsDevelopment())
 {
     app.UseExceptionHandler("/Home/Error");
-    // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
     app.UseHsts();
 }
 
@@ -28,6 +39,7 @@ app.UseRouting();
 
 app.UseAuthorization();
 
+// Map default controller route
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Index}/{id?}");

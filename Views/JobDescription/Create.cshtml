@@ -1,23 +1,30 @@
 @model ResumeScreener.Models.JobDescription
 
-<h2>Create Job Description</h2>
+<div class="container">
+    <h2 class="mb-4">Add Job Description</h2>
 
-<form asp-action="Create" method="post">
-    <div class="form-group">
-        <label asp-for="Role"></label>
-        <input asp-for="Role" class="form-control" />
-    </div>
-    <div class="form-group">
-        <label asp-for="Description"></label>
-        <textarea asp-for="Description" class="form-control"></textarea>
-    </div>
-    <div class="form-group">
-        <label>Required Skills (comma separated)</label>
-        <input type="text" name="RequiredSkillsInput" class="form-control" />
-    </div>
-    <div class="form-group">
-        <label asp-for="MinExperienceYears"></label>
-        <input asp-for="MinExperienceYears" class="form-control" type="number" />
-    </div>
-    <button type="submit" class="btn btn-primary">Save</button>
-</form>
+    <form asp-action="Create" method="post">
+        <div class="mb-3">
+            <label class="form-label">Role</label>
+            <input class="form-control" asp-for="Role" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Description</label>
+            <textarea class="form-control" asp-for="Description"></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Required Skills (comma separated)</label>
+            <input class="form-control" name="RequiredSkillsInput" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Minimum Experience (Years)</label>
+            <input class="form-control" type="number" asp-for="MinExperienceYears" />
+        </div>
+
+        <button type="submit" class="btn btn-primary">Save Job</button>
+        <a href="@Url.Action("List", "JobDescription")" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>

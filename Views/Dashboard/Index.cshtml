@@ -1,0 +1,45 @@
+@model List<ResumeScreener.Models.Candidate>
+@{
+    ViewData["Title"] = "Recruiter Dashboard";
+}
+
+<div class="container mt-4">
+    <h2>Recruiter Dashboard</h2>
+
+    <h4>Top 3 Candidates</h4>
+    <ul>
+        @if (ViewBag.TopCandidates != null)
+        {
+            foreach (var top in ViewBag.TopCandidates)
+            {
+                <li><strong>@top.Name</strong> - @top.MatchScore%</li>
+            }
+        }
+    </ul>
+
+    <table class="table table-striped mt-3">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Experience</th>
+                <th>Education</th>
+                <th>Skills</th>
+                <th>Match Score</th>
+                <th>Missing Skills</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var candidate in Model)
+            {
+                <tr class="@(ViewBag.TopCandidates != null && ViewBag.TopCandidates.Contains(candidate) ? "table-success" : "")">
+                    <td>@candidate.Name</td>
+                    <td>@candidate.YearsOfExperience</td>
+                    <td>@candidate.Education</td>
+                    <td>@candidate.Skills</td>
+                    <td>@candidate.MatchScore%</td>
+                    <td>@string.Join(", ", candidate.MissingSkills)</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

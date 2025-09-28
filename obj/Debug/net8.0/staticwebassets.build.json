@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "NcBIUTequ9ytglyDHtzDZxmcmLrEG2C6Mtv19XJ6FQM=",
+  "Hash": "tTbWZPI5qYMRpNcLcpVx/wunvBZlWhiDDh5WjCmUQCk=",
   "Source": "ResumeScreener",
   "BasePath": "_content/ResumeScreener",
   "Mode": "Default",
@@ -1212,6 +1212,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\uploads\\040f6f15-6ebb-4e02-b2be-d77bcb78f5a2.txt"
+    },
+    {
+      "Identity": "C:\\Users\\Admin\\Desktop\\ResumeScreener\\wwwroot\\uploads\\2becab0e-76b8-4fdc-968e-4fb940716c8d.txt",
+      "SourceId": "ResumeScreener",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\Desktop\\ResumeScreener\\wwwroot\\",
+      "BasePath": "_content/ResumeScreener",
+      "RelativePath": "uploads/2becab0e-76b8-4fdc-968e-4fb940716c8d.txt",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\2becab0e-76b8-4fdc-968e-4fb940716c8d.txt"
     },
     {
       "Identity": "C:\\Users\\Admin\\Desktop\\ResumeScreener\\wwwroot\\uploads\\ab02a1e1-8a8f-41c9-8812-66bd24e4228a.txt",

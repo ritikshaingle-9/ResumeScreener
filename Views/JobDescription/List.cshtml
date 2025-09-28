@@ -1,27 +1,38 @@
 @model List<ResumeScreener.Models.JobDescription>
 
-<h2>Saved Job Descriptions</h2>
+<div class="container">
+    <h2 class="mb-4">Saved Job Descriptions</h2>
 
-<table class="table table-bordered">
-    <thead>
-        <tr>
-            <th>Role</th>
-            <th>Description</th>
-            <th>Required Skills</th>
-            <th>Minimum Experience (Years)</th>
-        </tr>
-    </thead>
-    <tbody>
-        @foreach (var job in Model)
-        {
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    <table class="table table-striped table-bordered">
+        <thead class="table-dark">
             <tr>
-                <td>@job.Role</td>
-                <td>@job.Description</td>
-                <td>@string.Join(", ", job.RequiredSkills ?? new List<string>())</td>
-                <td>@job.MinExperienceYears</td>
+                <th>Role</th>
+                <th>Description</th>
+                <th>Required Skills</th>
+                <th>Min Experience (Years)</th>
+                <th>Actions</th>
             </tr>
-        }
-    </tbody>
-</table>
+        </thead>
+        <tbody>
+            @foreach (var job in Model)
+            {
+                <tr>
+                    <td>@job.Role</td>
+                    <td>@job.Description</td>
+                    <td>@string.Join(", ", job.RequiredSkills ?? new List<string>())</td>
+                    <td>@job.MinExperienceYears</td>
+                    <td>
+                        <a href="@Url.Action("Evaluate", "JobDescription", new { id = Model.IndexOf(job) })" class="btn btn-sm btn-success">Evaluate Resumes</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
 
-<a href="@Url.Action("Create", "JobDescription")" class="btn btn-primary">Add New Job</a>
+    <a href="@Url.Action("Create", "JobDescription")" class="btn btn-primary">Add New Job</a>
+</div>

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ResumeScreener")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2265bf28ee0d5747366ef9c1b565379efe3daeed")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1415e0e5c61c30da220656633d27ee3fd447e6d3")]
 [assembly: System.Reflection.AssemblyProductAttribute("ResumeScreener")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ResumeScreener")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

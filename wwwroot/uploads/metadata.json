@@ -64,5 +64,27 @@
       "JAVA",
       "AWS"
     ]
+  },
+  {
+    "OriginalFileName": "sample_resume.txt",
+    "StoredFileName": "2becab0e-76b8-4fdc-968e-4fb940716c8d.txt",
+    "UploadTime": "2025-09-28T07:25:29.7685472Z",
+    "Size": 674,
+    "ContentType": "text/plain",
+    "Email": "john.doe@example.com",
+    "Skills": [
+      "C#",
+      ".NET",
+      "ASP.NET",
+      "SQL",
+      "AZURE",
+      "DOCKER",
+      "KUBERNETES",
+      "REACT",
+      "JAVASCRIPT",
+      "PYTHON",
+      "JAVA",
+      "AWS"
+    ]
   }
 ]

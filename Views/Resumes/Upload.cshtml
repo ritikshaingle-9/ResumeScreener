@@ -2,20 +2,24 @@
     ViewData["Title"] = "Upload Resume";
 }
 
-<h2>Upload Resume</h2>
-
 @if (TempData["Success"] != null)
 {
     <div class="alert alert-success">@TempData["Success"]</div>
 }
 
-<form asp-action="Upload" method="post" enctype="multipart/form-data">
-    <div class="form-group">
-        <label for="resume">Choose a TXT Resume:</label>
-        <input type="file" class="form-control" id="resume" name="resume" accept=".txt" />
-    </div>
-    <button type="submit" class="btn btn-primary mt-2">Upload</button>
-</form>
+<div class="container">
+    <h2 class="mb-4">Upload Resume</h2>
+
+    <form asp-action="Upload" enctype="multipart/form-data" method="post">
+        <div class="mb-3">
+            <label class="form-label">Select Resume (PDF, DOCX, TXT)</label>
+            <input type="file" class="form-control" name="resumeFile" />
+        </div>
+
+        <button type="submit" class="btn btn-primary">Upload</button>
+    </form>
+</div>
+
 
 @if (!ViewData.ModelState.IsValid)
 {
